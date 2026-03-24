@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="AutoTuner">
+    <Position X="8.75" Y="0.75" Width="1.5" />
+    <NestedTypes>
+      <Struct Name="AutoTuner::TuningResult" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>include\core\AutoTuner.hpp</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>include\core\AutoTuner.hpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="GaussSolver">
+    <Position X="2" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAoAAIAAAAACgAAAAAAAAAAACA=</HashCode>
+      <FileName>include\core\GaussSolver.hpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MatrixGenerator">
+    <Position X="2" Y="3.5" Width="1.5" />
+    <NestedTypes>
+      <Struct Name="MatrixGenerator::GeneratedSystem" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>include\core\MatrixGenerator.hpp</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA=</HashCode>
+      <FileName>include\core\MatrixGenerator.hpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SeidelSolver">
+    <Position X="6.5" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABgAAQAAAAAAEAAAAAAAAAAAAAAACgAAAAAAAEAAACA=</HashCode>
+      <FileName>include\core\SeidelSolver.hpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SystemInfoProvider">
+    <Position X="8.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAKAAAAAAAAAAAAAAAAAAAAAYAEAABAAIAAAAAAA=</HashCode>
+      <FileName>include\core\SystemInfoProvider.hpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="HttpServer">
+    <Position X="4.25" Y="0.75" Width="1.5" />
+    <NestedTypes>
+      <Struct Name="HttpServer::ProblemSpec" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>include\server\HttpServer.hpp</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+      <Struct Name="HttpServer::SolveRequest" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>include\server\HttpServer.hpp</NewMemberFileName>
+        </TypeIdentifier>
+      </Struct>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAAgAABAgABAAAgAAAAAgAAAAAAAQgQAAAAA=</HashCode>
+      <FileName>include\server\HttpServer.hpp</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Struct Name="GaussMetrics">
+    <Position X="4.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAhAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>include\core\GaussSolver.hpp</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="SeidelRunMetrics">
+    <Position X="6.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAhAgCAAAAAAAAAgAAACAAAAAAAAAAAAAAAQAAAAA=</HashCode>
+      <FileName>include\core\SeidelSolver.hpp</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Struct Name="SystemInfo">
+    <Position X="8.75" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAAAAAAQAAAAAAAIAAAAAAAAAAACBAAAA=</HashCode>
+      <FileName>include\core\SystemInfoProvider.hpp</FileName>
+    </TypeIdentifier>
+  </Struct>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
